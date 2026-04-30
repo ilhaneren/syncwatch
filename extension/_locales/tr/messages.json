@@ -1,0 +1,107 @@
+{
+  "extName": {
+    "message": "SyncWatch",
+    "description": "Eklenti adı"
+  },
+  "extDescription": {
+    "message": "Arkadaşlarınızla birlikte video izleyin - YouTube, Netflix, Prime ve daha fazlası",
+    "description": "Eklenti açıklaması"
+  },
+  "createRoom": {
+    "message": "Oda Oluştur",
+    "description": "Oda oluştur butonu"
+  },
+  "joinRoom": {
+    "message": "Odaya Katıl",
+    "description": "Odaya katıl butonu"
+  },
+  "leaveRoom": {
+    "message": "Odadan Ayrıl",
+    "description": "Odadan ayrıl butonu"
+  },
+  "enterInviteCode": {
+    "message": "Davet kodunu girin",
+    "description": "Davet kodu placeholder"
+  },
+  "copyInviteLink": {
+    "message": "Davet Linkini Kopyala",
+    "description": "Davet linki kopyala butonu"
+  },
+  "copied": {
+    "message": "Kopyalandı!",
+    "description": "Kopyalama onayı"
+  },
+  "userName": {
+    "message": "Adınız",
+    "description": "Kullanıcı adı placeholder"
+  },
+  "typeMessage": {
+    "message": "Bir mesaj yazın...",
+    "description": "Sohbet girişi placeholder"
+  },
+  "send": {
+    "message": "Gönder",
+    "description": "Gönder butonu"
+  },
+  "usersInRoom": {
+    "message": "$COUNT$ çevrimiçi",
+    "description": "Kullanıcı sayısı",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "userJoined": {
+    "message": "$NAME$ odaya katıldı",
+    "description": "Kullanıcı katıldı bildirimi",
+    "placeholders": {
+      "name": { "content": "$1" }
+    }
+  },
+  "userLeft": {
+    "message": "$NAME$ odadan ayrıldı",
+    "description": "Kullanıcı ayrıldı bildirimi",
+    "placeholders": {
+      "name": { "content": "$1" }
+    }
+  },
+  "noVideoDetected": {
+    "message": "Bu sayfada video bulunamadı. Desteklenen bir video sitesine gidin.",
+    "description": "Video bulunamadı mesajı"
+  },
+  "connecting": {
+    "message": "Bağlanıyor...",
+    "description": "Bağlanıyor durumu"
+  },
+  "connected": {
+    "message": "Bağlı",
+    "description": "Bağlı durumu"
+  },
+  "disconnected": {
+    "message": "Bağlantı kesildi",
+    "description": "Bağlantı kesildi durumu"
+  },
+  "host": {
+    "message": "Ev Sahibi",
+    "description": "Host rozeti"
+  },
+  "microphone": {
+    "message": "Mikrofon",
+    "description": "Mikrofon butonu"
+  },
+  "camera": {
+    "message": "Kamera",
+    "description": "Kamera butonu"
+  },
+  "playlist": {
+    "message": "Oynatma Listesi",
+    "description": "Playlist sekmesi"
+  },
+  "chat": {
+    "message": "Sohbet",
+    "description": "Sohbet sekmesi"
+  },
+  "addToPlaylist": {
+    "message": "Mevcut videoyu oynatma listesine ekle",
+    "description": "Playlist'e ekle butonu"
+  }
+}

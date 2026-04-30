@@ -1,0 +1,107 @@
+{
+  "extName": {
+    "message": "SyncWatch",
+    "description": "Extension name"
+  },
+  "extDescription": {
+    "message": "Watch videos together with friends - sync YouTube, Netflix, Prime & more",
+    "description": "Extension description"
+  },
+  "createRoom": {
+    "message": "Create Room",
+    "description": "Create room button"
+  },
+  "joinRoom": {
+    "message": "Join Room",
+    "description": "Join room button"
+  },
+  "leaveRoom": {
+    "message": "Leave Room",
+    "description": "Leave room button"
+  },
+  "enterInviteCode": {
+    "message": "Enter invite code",
+    "description": "Invite code placeholder"
+  },
+  "copyInviteLink": {
+    "message": "Copy Invite Link",
+    "description": "Copy invite link button"
+  },
+  "copied": {
+    "message": "Copied!",
+    "description": "Copied confirmation"
+  },
+  "userName": {
+    "message": "Your name",
+    "description": "Username input placeholder"
+  },
+  "typeMessage": {
+    "message": "Type a message...",
+    "description": "Chat input placeholder"
+  },
+  "send": {
+    "message": "Send",
+    "description": "Send button"
+  },
+  "usersInRoom": {
+    "message": "$COUNT$ online",
+    "description": "Users count",
+    "placeholders": {
+      "count": { "content": "$1" }
+    }
+  },
+  "userJoined": {
+    "message": "$NAME$ joined the room",
+    "description": "User joined notification",
+    "placeholders": {
+      "name": { "content": "$1" }
+    }
+  },
+  "userLeft": {
+    "message": "$NAME$ left the room",
+    "description": "User left notification",
+    "placeholders": {
+      "name": { "content": "$1" }
+    }
+  },
+  "noVideoDetected": {
+    "message": "No video detected on this page. Navigate to a supported streaming site.",
+    "description": "No video message"
+  },
+  "connecting": {
+    "message": "Connecting...",
+    "description": "Connecting status"
+  },
+  "connected": {
+    "message": "Connected",
+    "description": "Connected status"
+  },
+  "disconnected": {
+    "message": "Disconnected",
+    "description": "Disconnected status"
+  },
+  "host": {
+    "message": "Host",
+    "description": "Host badge"
+  },
+  "microphone": {
+    "message": "Microphone",
+    "description": "Microphone button"
+  },
+  "camera": {
+    "message": "Camera",
+    "description": "Camera button"
+  },
+  "playlist": {
+    "message": "Playlist",
+    "description": "Playlist tab"
+  },
+  "chat": {
+    "message": "Chat",
+    "description": "Chat tab"
+  },
+  "addToPlaylist": {
+    "message": "Add current video to playlist",
+    "description": "Add to playlist button"
+  }
+}

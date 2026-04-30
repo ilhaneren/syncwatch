@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <div class="popup">
+    <!-- Header -->
+    <div class="header">
+      <div class="logo">
+        <img src="../icons/icon48.png" alt="SyncWatch" width="32" height="32">
+        <span class="logo-text">SyncWatch</span>
+      </div>
+      <div class="status" id="status">
+        <span class="status-dot"></span>
+        <span class="status-text" data-i18n="connecting"></span>
+      </div>
+    </div>
+
+    <!-- No Room State -->
+    <div id="no-room" class="section">
+      <div class="input-group">
+        <label data-i18n="userName"></label>
+        <input type="text" id="username" placeholder="Player" maxlength="20">
+      </div>
+
+      <button class="btn btn-primary" id="btn-create" data-i18n="createRoom"></button>
+
+      <div class="divider"><span>OR</span></div>
+
+      <div class="input-group">
+        <label data-i18n="enterInviteCode"></label>
+        <input type="text" id="invite-code" placeholder="ABC123" maxlength="6" style="text-transform: uppercase; letter-spacing: 3px; text-align: center; font-size: 18px;">
+      </div>
+
+      <button class="btn btn-secondary" id="btn-join" data-i18n="joinRoom"></button>
+    </div>
+
+    <!-- Active Room State -->
+    <div id="active-room" class="section" style="display:none;">
+      <div class="room-info">
+        <div class="room-code" id="room-code"></div>
+        <div class="room-users" id="room-users"></div>
+      </div>
+
+      <div class="user-list" id="user-list"></div>
+
+      <div class="actions">
+        <button class="btn btn-accent" id="btn-copy-link" data-i18n="copyInviteLink"></button>
+        <button class="btn btn-danger" id="btn-leave" data-i18n="leaveRoom"></button>
+      </div>
+    </div>
+
+    <!-- Error display -->
+    <div id="error-msg" class="error" style="display:none;"></div>
+  </div>
+
+  <script src="../shared/constants.js"></script>
+  <script src="popup.js"></script>
+</body>
+</html>
