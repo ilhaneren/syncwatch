@@ -21,11 +21,7 @@ Arkadaşlarınla aynı anda video izlemeni sağlayan tarayıcı uzantısı. YouT
 
 ### Sunucu
 
-```bash
-cd server
-npm install
-npm start
-```
+Sinyal sunucusu bu repoda yer almaz. Uzantı, `extension/shared/constants.js` içindeki `SERVER_URL` adresine bağlanır (geliştirme için varsayılan: `http://localhost:3001`). Kendi Socket.IO sinyal sunucunu bu portta çalıştırıp adresi buradan yapılandırabilirsin.
 
 ### Uzantı
 
